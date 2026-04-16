@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "141416780335",
+    "project_id": "offlineapp-7aedb",
+    "storage_bucket": "offlineapp-7aedb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:141416780335:android:e66ec38f6e981202422cda",
+        "android_client_info": {
+          "package_name": "com.example.offline_fir"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDjzgAalr1bRB2kWW0YaLKYEC-MfTp3GMI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
